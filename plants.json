@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Alocasia Corm",
+    "medium": "water",
+    "interval_days": 4,
+    "light_setup": "LED Grow Strip (12h)",
+    "last_watered": "2026-12-04"
+  },
+  {
+    "name": "Pothos Cutting",
+    "medium": "water",
+    "interval_days": 5,
+    "light_setup": "LED Grow Strip (12h)",
+    "last_watered": "2026-12-03"
+  },
+  {
+    "name": "Philodendron",
+    "medium": "substrate",
+    "interval_days": 7,
+    "light_setup": "LED Grow Strip (12h)",
+    "last_watered": "2026-12-01"
+  }
+]
